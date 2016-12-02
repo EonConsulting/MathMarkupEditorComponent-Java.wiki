@@ -1,1 +1,1 @@
-All the documentation can be found here: **MathML - LaTeX Java Implementation Wiki!!**
+This component uses FMath to implement both Latex and MathML functionality of the UNISA ECS project. FMath is a library that has support for Java, C++, JavaScript and Flash. The Java implementation of this library will be used for the creation of mathematical formulae on UNISA ECS project. The MathML or LaTeX markup gets translated into a base64 image string and this string can be persisted to a database and later retrieved to be used as needed.
