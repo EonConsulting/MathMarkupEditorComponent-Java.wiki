@@ -1,6 +1,6 @@
  • FMath includes a rich set of built-in commands.
 
- • Full programming language features allow complicated macros to be easily defined. Decodes chunked encoding. 
+ • Full programming language features allow complicated macros to be easily defined.Decodes chunked encoding. 
 
  • Most complete selection of mathematical and special symbols.
 
