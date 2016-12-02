@@ -1,0 +1,1 @@
+The Java support of FMath will be used on the UNISA ESC project. Grab the JAR file from the FMath official website http://www.fmath.info/ or the relevant maven repository. Include a maven dependency in your pom or include the JAR in your project classpath to use the relevant provided to implement MathML or LaTeX.
